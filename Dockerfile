@@ -14,7 +14,6 @@ COPY --chown=node:node package.json ./
 COPY --chown=node:node server ./server
 COPY --chown=node:node scripts ./scripts
 RUN mkdir /data && chown node:node /data
-VOLUME /data
 USER node
 EXPOSE 3001
 CMD ["node", "server/index.js"]
